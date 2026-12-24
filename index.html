@@ -48,8 +48,7 @@
   nav a{padding:9px 11px;border-radius:8px;text-decoration:none;font-size:.92rem;font-weight:600;color:var(--muted)}
   nav a:hover{background:var(--surface2);color:var(--green)}
   nav a:focus-visible,.btn:focus-visible,.filters button:focus-visible,
-  .repo-link:focus-visible,.copy-btn:focus-visible,.panel a:focus-visible,
-  .sec-sub a:focus-visible,.facts a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+  .repo-link:focus-visible,.sec-sub a:focus-visible,.facts a:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 
   header{padding:52px 0 44px}
   .hero-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:40px;align-items:start}
@@ -165,20 +164,6 @@
   .tl h3{margin:0 0 4px;font-size:1.08rem}
   .tl p{margin:0;color:var(--muted);max-width:42em}
 
-  .li-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .panel h3{margin:0 0 12px;font-size:1.08rem}
-  .panel ol{margin:0;padding-left:20px;color:var(--muted);display:grid;gap:9px}
-  .panel li strong{color:var(--ink)}
-  .panel a{color:var(--green);font-weight:700;text-underline-offset:3px;overflow-wrap:anywhere}
-  .copybox{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:.95rem;margin-bottom:12px}
-  .copybox p{margin:0 0 8px;color:var(--muted)}
-  .copybox p:last-child{margin:0}
-  .copybox .lbl{font-family:"JetBrains Mono",monospace;font-size:.76rem;font-weight:800;
-    text-transform:uppercase;letter-spacing:.06em;color:var(--green)}
-  .copy-btn{min-height:42px;padding:9px 16px;border-radius:9px;border:1px solid var(--line2);
-    background:var(--surface2);color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
-  .copy-btn:hover{border-color:var(--green-dim);color:var(--green)}
 
   footer{border-top:1px solid var(--line);padding:36px 0 calc(36px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   footer .wrap{display:flex;gap:16px;flex-wrap:wrap;align-items:center;justify-content:space-between}
@@ -187,7 +172,7 @@
   footer .name .prompt{color:var(--green)}
 
   @media (max-width:860px){
-    .hero-grid,.li-grid{grid-template-columns:1fr}
+    .hero-grid{grid-template-columns:1fr}
     header{padding:36px 0 32px}
     .photo-card{max-width:440px}
     .tl li{grid-template-columns:22px 1fr;gap:12px}
@@ -207,7 +192,6 @@
     <a href="#projetos">Projetos</a>
     <a href="#habilidades">Habilidades</a>
     <a href="#trajetoria">Trajetória</a>
-    <a href="#linkedin">LinkedIn</a>
     <a href="#contato">Contato</a>
   </div>
 </nav>
@@ -391,37 +375,6 @@
   </div>
 </section>
 
-<section id="linkedin">
-  <div class="wrap">
-    <p class="sec-kicker"><span class="prompt">$</span> ./publicar-no-linkedin.sh</p>
-    <h2 class="sec">Como este portfólio entra no LinkedIn</h2>
-    <p class="sec-sub">O LinkedIn não importa portfólio de nenhuma plataforma automaticamente — ele aceita links. A combinação que funciona para TI: meu <a href="https://github.com/rodolfocurvo" target="_blank" rel="noopener noreferrer"><strong>GitHub (@rodolfocurvo)</strong></a> guardando cada projeto (é onde recrutador técnico olha) e <strong>este portfólio</strong> como a página única que resume tudo. Os dois links vão nos mesmos lugares do perfil.</p>
-    <div class="li-grid">
-      <div class="panel">
-        <h3>Onde colar os links</h3>
-        <ol>
-          <li><strong>Destaques (Featured)</strong> — primeiro item do perfil: link deste portfólio, com título “Portfólio — Dados e Cibersegurança”; ao lado, os projetos: <a href="https://github.com/rodolfocurvo/pentest-lab" target="_blank" rel="noopener noreferrer">pentest-lab</a>, <a href="https://github.com/rodolfocurvo/analise-cambio-ptax" target="_blank" rel="noopener noreferrer">analise-cambio-ptax</a> e <a href="https://github.com/rodolfocurvo/analise-phishing" target="_blank" rel="noopener noreferrer">analise-phishing</a>.</li>
-          <li><strong>Seção “Sobre”</strong> — última linha do texto: portfólio + <a href="https://github.com/rodolfocurvo" target="_blank" rel="noopener noreferrer">github.com/rodolfocurvo</a>.</li>
-          <li><strong>Informações de contato</strong> — campo de site, com o link do portfólio e o do GitHub.</li>
-          <li><strong>Cada projeto novo</strong> — vira um repositório no GitHub com README explicando problema, método e conclusão; o link entra no card correspondente aqui.</li>
-        </ol>
-      </div>
-      <div class="panel">
-        <h3>Textos prontos para o perfil</h3>
-        <div class="copybox">
-          <p class="lbl">Título (headline)</p>
-          <p id="headline">Analista de Dados Júnior | Cibersegurança Júnior (em transição) | Python · SQL · Excel · Power BI | Inglês avançado</p>
-        </div>
-        <button class="copy-btn" type="button" data-copy="headline">Copiar título</button>
-        <div class="copybox" style="margin-top:16px">
-          <p class="lbl">Sobre</p>
-          <p id="sobre">Profissional em transição para tecnologia, com experiência em operações comerciais e financeiras (câmbio e comércio exterior, certificação ABRACAM ABT 1). Formação em Análise de Dados Comercial pela EBAC e graduação em Segurança Cibernética em andamento na Unicesumar. Trabalho com Python, SQL, Excel e Power BI, e pratico segurança em laboratório próprio (Kali Linux, Nmap, Metasploit), com projetos publicados no GitHub. Meu diferencial: entendo o negócio financeiro por trás dos dados e dos riscos. Inglês avançado, com vivência em Vancouver, Canadá. Aberto a oportunidades júnior em dados e cibersegurança.</p>
-        </div>
-        <button class="copy-btn" type="button" data-copy="sobre">Copiar “Sobre”</button>
-      </div>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer id="contato">
@@ -472,12 +425,6 @@
       done(ok);
     }
   }
-  document.querySelectorAll('[data-copy]').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var el = document.getElementById(btn.getAttribute('data-copy'));
-      if (el) copyText(el.textContent.trim(), btn);
-    });
-  });
   var emailBtn = document.getElementById('copy-email');
   if (emailBtn) emailBtn.addEventListener('click', function(){
     copyText('curvo.rod@gmail.com', emailBtn);
