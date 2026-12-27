@@ -193,6 +193,7 @@
     <a href="#habilidades">Habilidades</a>
     <a href="#trajetoria">Trajetória</a>
     <a href="#contato">Contato</a>
+    <a href="en.html" hreflang="en" aria-label="View in English" style="border:1px solid var(--line2);color:var(--green)">EN</a>
   </div>
 </nav>
 
@@ -242,7 +243,7 @@
   <div class="wrap">
     <p class="sec-kicker"><span class="prompt">$</span> ls ~/projetos</p>
     <h2 class="sec">Projetos e laboratórios</h2>
-    <p class="sec-sub">Três projetos já publicados no GitHub — dados, phishing e pentest — e os próximos passos do roteiro, declarados como estão: em andamento ou planejados, sem maquiagem.</p>
+    <p class="sec-sub">Quatro projetos já publicados no GitHub — dados, phishing, pentest e investigação de logs — e os próximos passos do roteiro, declarados como estão: em andamento ou planejados, sem maquiagem.</p>
     <div class="filters" role="group" aria-label="Filtrar projetos por área">
       <button type="button" data-filter="all" aria-pressed="true">Todos</button>
       <button type="button" data-filter="dados" aria-pressed="false">Dados</button>
@@ -293,12 +294,13 @@
         <p class="deliver"><b>Entrega</b>Relatório 03 publicado; níveis Medium/High como próximo passo</p>
       </article>
 
-      <article class="card" data-area="sec">
-        <div class="tags"><span class="tag sec">Cibersegurança</span><span class="tag state">Planejado</span></div>
-        <h3>Investigação de logs e detecção</h3>
-        <p>Laboratório para gerar e investigar logs de eventos, montar uma linha do tempo de incidente simulado e escrever regras simples de detecção — o dia a dia de um analista SOC nível 1.</p>
-        <div class="tools"><span>Logs</span><span>SIEM</span><span>Detecção</span></div>
-        <p class="deliver"><b>Entrega prevista</b>Relatório de investigação com linha do tempo do incidente</p>
+      <article class="card featured" data-area="sec">
+        <div class="tags"><span class="tag sec">Cibersegurança</span><span class="tag state live">● Publicado no GitHub</span></div>
+        <h3>Investigação de logs estilo SOC<span class="repo">soc-log-analysis</span></h3>
+        <p>Investigação defensiva de um <strong>log de autenticação SSH</strong>: força bruta com <strong>214 tentativas</strong> de um IP externo, conta <strong>deploy comprometida</strong>, leitura de <strong>/etc/shadow</strong> e download de payload — linha do tempo completa, IOCs e regra de detecção.</p>
+        <div class="tools"><span>Logs</span><span>SSH</span><span>SOC N1</span><span>grep</span><span>Detecção</span></div>
+        <p class="deliver"><b>Entrega</b>Relatório de investigação publicado, com evidências, impacto, contenção e prevenção</p>
+        <a class="repo-link" href="https://github.com/rodolfocurvo/soc-log-analysis" target="_blank" rel="noopener noreferrer">Ver no GitHub <span aria-hidden="true">↗</span></a>
       </article>
 
     </div>
